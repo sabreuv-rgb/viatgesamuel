@@ -51,9 +51,9 @@ class ViatgesAdapter(
             binding.dataSortida.text = viatge.dataSortida
             binding.dataTornada.text = viatge.dataTornada
 
-           val color =  if(viatge.preferit) R.color.favorit
-                else R.color.black
-               binding.favorit.setIconTintResource(color)
+            val color = if (viatge.preferit) R.color.favorit
+            else R.color.black
+            binding.favorit.setIconTintResource(color)
 
 
 
